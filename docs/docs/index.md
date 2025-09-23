@@ -2,8 +2,36 @@
 
 **Elias Saarenpää**
 
-Write a brief introduction here. What past experience or knowledge do you have relating to the course? What are your expectations?
+Odotan saavani syvemmän ymmärryksen koneoppimisesta ja siitä miten sitä voi hyödyntää työelämässä. Tämän lisäksi, toivon oppivani akateemisia kirjoitustaitoja.
 
-## Choose your language
+Tein "templates"-kansion, mihin laitoin cookiecutterilla tehdyt templatet.
 
-Note that you can write either in Finnish :flag_fi: or English :flag_gb: :flag_us: unless otherwise stated in the course. Feel free to rename e.g. `self-evalution.md` to `itsearviointi.md` if you prefer Finnish.
+Saatan skipata oppimispäiväkirjassa aiheita, mistä ymmärrän jo etukäteen, eli kirjoitan vain uusista/oppimistani asioista.
+
+## Oppimispäiväkirjasta
+
+### Miksi oppimispäiväkirja?
+
+Lyhytmuistisen pänttäämisen sijaan, oppimispäiväkirja auttaa perehtymään aiheeseen syvällisesti, reflektoiden oppimaansa. Tämä formaatti mahdollistaa oppimisen erilaisten lähestymistapojen kautta, kuten tiedemäisten hypoteesien esittämisen ja niiden tutkimisen kautta. 
+
+Oppimispäiväkirjassa ei riitä, että osaa vain seurata tutoriaaleja. Tämän sijaan, se on esseemäinen pohdinta, missä aiheeseen perehdytään kyseenalaistamalla asioiden luonnetta. Tällä tavalla voidaan syventää ymmärrystä aiheesta, sen pinnallisen muistamisen sijaan.
+
+### Rakenne
+
+Oppimispäiväkirjaan tulee viikottaisia merkintöjä. Näissä tulee näkyä todisteita aiheen osaamistesta ja ymmärryksestä. Merkinnöissä on siis tärkeää painottaa kuinka on työskennelty, mitä on tehty, mitä omia oivalluksia on ilmennyt, sekä kuvankaappauksia tehtävistä todisteeksi.
+
+Merkinnöillä on rajoituksia. Yhden merkinnän suosituspituus on 500 sanaa, sillä on tärkeä keskittyä olennaiseen, sekä oppia kiteyttämään se lyhyesti. Tämän ohella on siis suositeltavaa käyttää kuvia tekstin tukemiseksi.
+
+### Tyyli
+
+Lähtökohtaisesti oppimispäiväkirjan tyylin tulee olla akateeminen. Akateemisen kirjoittaminen on kriittistä. Siinä lukija ymmärtää kirjoittajan esittämät ajatukset, sekä hänelle ilmenee kirjoittajan lähteet, sekä kirjoittajan arvio niiden uskottavuudesta. Systemaattisuus helpottaa näiden piirteiden ylläpitämisessä. Yksi tällainen systeemi on Vancouver-lähdeviittaus.
+
+Vaikka tyyli on akateeminen, oppimispäiväkirjan saa kirjoittaa minä-muodossa. Tämän lisäksi teksti ei saa olla pelkkää pohdintaa ja reflektointia. Tekstistä täytyy nähdä kuinka hyvin olen oppinut keskeisen sisällön, sekä kuinka hyvin osaan sitä soveltaa. 
+
+## Vancouver-lähdeviittaus
+
+Tuomas Soukko demonstroi julkaisussaan "Pelimoottorien kehittämisen kannattavuus"  Vancouver-tyylisen lähdeviittausken käyttämistä. Hän kertoo pelimoottorien uudelleenkäytettävyyden merkityksestä ja käyttää Ubisoft-peliyhtiötä esimerkkinä: "Ubisoft tunnetusti hyödynsi Assassin’s Creed -pelin hiipimispelimekaniikkaa uudelleen Watch Dogs -pelissä. Pelimekaniikka itsessään oli noin 100 000 riviä koodia, joten koodin uudelleenkäyttö antaa moottorille enemmän arvoa." Tässä viittaus vahvistaa Soukon väittämää uudelleenkäyettävyyden merkityksestä ja antaa mahdollistaa tekstin kriittisen tulkinnan Soukon subjektiivisen näkemyksen ohella. [^1. pelimoottorien_kehittämisen_kannattavuus] 
+
+Soukon tekstissä esiintyy Vancouver-tyylinen lähdeviitaus. Lähdeviittaus koostuu lähdeluotteloviittauksesta, sekä sen merkinnästä tekstin välissä. Viittauksen paikka vaihtelee kontekstin mukaan. Jos koko kappale käsittelee viittausta, sen paikka on kappaleen viimeisen pisteen ulkopuolella. Vastakkaisesti jos vain yksi lause kappaleen sisällä käsittelee lähdettä, tulee lähdemerkintä laittaa tämän virkkeen sisälle, ennen tämän viimeistä pistettä. Aikasemman Ubisoft-viittauksen kappaleessa merkintä on laitettu kappaleen loppuun viimeisen pisteen jälkeen: "...moottorille enemmän arvoa. [34.]", sillä viittaus liittyy koko kappaleen käsittelemään aiheeseen.
+
+[^1. pelimoottorien_kehittämisen_kannattavuus] Tuomas, S. (2020): Pelimoottorien kehittämisen kannattavuus. [Theseus](https://urn.fi/URN:NBN:fi:amk-2020052112814)
