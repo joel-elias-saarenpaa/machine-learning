@@ -10,6 +10,7 @@
 - [Kurssin aikataulu](https://edukainuu-my.sharepoint.com/:x:/g/personal/jani_sourander_kamk_fi/ET6vmA6A77xDuhoiC9nCVUwBrBqygFxyYEwYBVu8x8rI_Q?rtime=Jn0_qUPl3Ug)
 - [Kurssin oppimispäiväkirjan formaatti](https://sourander.github.io/oat/)
 - [Kurssin oppikirja](https://kamk.finna.fi/Record/kamk.99640285106247)
+- [Vancouver lähdeviittaus](https://libguides.kamk.fi/c.php?g=657740&p=5157950)
 
 ## SSH
 ```ssh-keygen -t ed25519 -C "eliassaarenpaa2@kamk.fi [PC/laptop name]"```\

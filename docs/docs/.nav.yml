@@ -6,5 +6,6 @@ nav:
   # You can give a dir name a custom name
   # Example: a need special character ('ö' or whitespace)
   - index.md
+  - Templates: cutter_templates
   - Viikkomerkinnät: weeks
   - "*"
