@@ -1,6 +1,2 @@
-# 36: Title for the second week
+# 36: Data: Datasetti 3.9.2025
 
-This file contains the learning diary entry for the week 36/2025. Read more about the structure of the learning diary entries from the [Oppimispäiväkirja 101](https://sourander.github.io/oat/) guide (in Finnish).
-
-!!! note
-    This is a note. Boxes like these are called an *admonitions*. Please read Material for MkDocs documentation for more information.
