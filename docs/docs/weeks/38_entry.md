@@ -1,6 +1,6 @@
 # 38: Luento 4, algoritmi: k-NN, data: Autot, tehtävä: Elbow-menetelmä
 
-> [k-NN-tehtävänanto](https://sourander.github.io/ml-perusteet/algoritmit/knn/tehtavat/)
+> [k-NN-tehtävänanto](https://sourander.github.io/ml-perusteet/algoritmit/distance/knn/)
 
 ## k-NN algoritmin yksinkertaisuus ja toimintaperiaate
 
