@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+notebook
+shap
+xgboost
+opencv-python
