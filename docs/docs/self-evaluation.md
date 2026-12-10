@@ -24,10 +24,18 @@ Olisin aikatauluttanut kurssitoteutukseni ja työkuorman paremmin.
 
 Suoritin kurssia tunnollisesti ja mielestäni tein hyvää jälkeä. En toki palauttanut ajoissa kaikkea, joten se varmasti vaikuttaa arvosanaan. 
 
+### Tietotaidot 
+
 Tunnistan oman osaamiseni tason ja olen päiväkirjani, sekä tehtäväpalautusten laadun kautta todistanut hallitsevani kurssilla käydyn sisällön. Antaisin tästä kohdasta arvosanan 4-5.
+
+### Asiatyyli
 
 Pyrin kirjoittamaan päiväkirjan asiatyylin mukaisesti ja lähdemerkinnät ovat oikeassa paikassa. Tästä en keksi valitettavaa, joten antaisin itselleni arvosanan 5.
 
+### Opiskeluaktiivisuus
+
 Opiskeluaktiivisuus jäi vaajaksi huonon aikataulutuksen takia, tämän on selvästi heikoin lenkki ja siitä antaisin ehkä 1-2.
+
+### Lähdeviitteet
 
 Käytin paljon erilaisia lähteitä ja pyrin ottamaan niistä sisältöä tukemaan päiväkirjamerkintöjä. En kuitenkaan tehnyt hirveästi vuoropuhelua lähteiden kanssa, mikä olisi tehnyt lähteiden käytöstä merkityksellisempää. Valitsin kuitenkin ajantaisia, sekä luotettavia lähteitä, sekä kirjoitin lähdeluottelon oikein. Tästä antaisin arvosanaksi 4.
