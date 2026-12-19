@@ -2,7 +2,7 @@
 
 ## Description
 
-- KAMK Course: 'Introduction to Machine Learning'
+- KAMK-course: 'Introduction to Machine Learning'
 - Data processing for machine learning
 - Decision and binary -trees
 - Classification
